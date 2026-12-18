@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 76" width="100%" fill="none">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A0E17" />
+      <stop offset="50%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="footBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.4" />
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="844" height="60" rx="12" fill="url(#footBg)" stroke="url(#footBorder)" stroke-width="1.2" />
+  <text x="36" y="43" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="13.5" font-weight="600">
+    ❯
+  </text>
+  <text x="54" y="43" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="13.5">
+    echo
+  </text>
+  <text x="94" y="43" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="13.5">
+    "Thanks for visiting! Let's build something awesome together."
+  </text>
+  <text x="824" y="43" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="12">
+    exit 0
+  </text>
+</svg>
